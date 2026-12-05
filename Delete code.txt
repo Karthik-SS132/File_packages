@@ -31,7 +31,6 @@ delete from call_assignment_store
 delete from call_register
 delete from call_register_actions
 delete from call_register_store
-delete from call_register_store_multivisits
 delete from call_resource_utilisation_log
 delete from call_resource_utilisation_log_store
 delete from call_standard_time
